@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+    background: white;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background-color:rgb(183, 180, 180);
+    color: black;
+    cursor: pointer;
+}
+
